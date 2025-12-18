@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ONLINE RECIPE SHARING PORTAL</title>
+
+</head>
+<body bgcolor="lightblue">
+
+    <h1 font size=35px;>ONLINE RECIPE SHARING PORTAL</h1>
+    <hr>
+
+    <!-- Navigation Links -->
+    <a href="#home">Home</a>    |
+    <a href="#upload">Upload Recipe</a>    |
+    <a href="#search">Search Recipe</a>    |
+    <a href="#categories">Categories</a>    |
+    <a href="#feedback">Feedback</a>    |
+    <a href="#contact">Contact Us</a>
+    <hr>
+
+    <!-- Home Section -->
+    <h2 id="home">Welcome to the Recipe Sharing Portal</h2>
+    <img src ="C:\Users\dhiya\Pictures\Screenshots\Screenshot 2025-12-01 204922.jpg" /width="250"><br>
+     <video width="300" controls>
+     <source src="C:\Users\dhiya\Downloads\247926_small.mp4" type="video/mp4">
+     </video><br>
+     <audio controls>
+     <source src="C:\Users\dhiya\Downloads\cooking-food-music-312872.mp3" type="audio/mp3">
+      </audio>
+       <h3><p><i>Welcome to our online portal where food lovers can share and discover delicious recipes from all around the world.</i></p>
+    <p><i>Here, you can upload your own recipes, search for recipes shared by others, and learn new cooking ideas every day!</i></p></h3>
+
+
+    <hr>
+
+    <!-- Upload Recipe Section -->
+    <h2 id="upload"> Upload Your Recipe</h2>
+    <h3><p>Fill in the details below to share your favorite recipe with others!</p></h3>
+
+    <form>
+        <label>Recipe Name:</label><br>
+        <input type="text" name="Recipe Name" placeholder="Enter recipe name"><br><br>
+
+        <label>Author Name:</label><br>
+        <input type="text" name="Author Name" placeholder="Enter your name"><br><br>
+
+        <label>Recipe Category:</label><br>
+        <select name="Category">
+            <option>--Select Category--</option>
+            <option>Indian</option>
+            <option>Chinese</option>
+            <option>Italian</option>
+            <option>Desserts</option
+            <option>Snacks</option>
+            <option>Drinks</option>
+        </select><br><br>
+
+        <label>Ingredients:</label><br>
+        <textarea name="ingredients" rows="4" cols="40" placeholder="List your ingredients here..."></textarea><br><br>
+
+        <label>Preparation Steps:</label><br>
+        <textarea name="steps" rows="5" cols="40" placeholder="Write your cooking steps..."></textarea><br><br>
+
+        <label>Upload Recipe Image:</label><br>
+        <input type="file" name="image"><br><br>
+
+        <input type="submit" value="Submit Recipe">
+        <input type="reset" value="Clear Form">
+    </form>
+ 
+    <hr>
+
+    <!-- Search Recipe Section -->
+    <h2 id="search">Search Recipes</h2>
+    <p>Find recipes by name or category.</p>
+
+    <form>
+        <label>Enter Recipe Name:</label><br>
+        <input type="text" name="search" placeholder="e.g., Paneer Curry"><br><br>
+        <label>Select Category:</label><br>
+        <select name="searchcategory">
+            <option>--Select Category--</option>
+            <option>Indian</option>
+            <option>Chinese</option>
+            <option>Italian</option>
+            <option>Desserts</option>
+            <option>Snacks</option>
+            <option>Drinks</option>
+        </select><br><br>
+        <input type="submit" value="Search">
+    </form>
+
+    <hr>
+
+    <!-- Categories Section -->
+    <h2 id="categories">Popular Categories</h2>
+    <ul>
+        <h4><li><b>Indian Recipes:</b></h4></li><ol><li> Paneer Curry</li><li> Biryani</li><li> Dosa</li></ol>
+        <h4><li><b>Chinese Recipes:</b></h4></li><ol><li> Noodles</li><li> Fried Rice</li><li> Manchurian</li></ol>
+        <h4><li><b>Italian Recipes:</b></h4></li><ol><li> Pasta</li><li> Pizza</li><li> Lasagna</li></ol>
+        <h4><li><b>Desserts:</b></h4></li><ol><li> Cake</li><li> Ice Cream</li><li> Gulab Jamun</li></ol>
+        <h4><li><b>Snacks:</b></h4></li><ol><li> Samosa</li><li> Sandwich</li><li> Pakora</li></ol>
+        <h4><li><b>Drinks:</b></h4></li><ol><li> Mango Shake</li><li> Lemon Juice</li></ol></li>
+    </ul>
+
+    <hr>
+
+    <!-- Feedback Section -->
+    <h2 id="feedback">User Feedback</h2>
+    <p>We value your feedback! Please share your experience with our portal.</p>
+
+    <form>
+        <label>Your Name:</label><br>
+        <input type="text" name="username" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+        <label>Password:</label><br>
+        <input type="password" name="psw" required><br><br>
+
+        <label>Rate Our Website:</label><br>
+        <input type="radio" name="rating" value="Excellent"> Excellent
+        <input type="radio" name="rating" value="Good"> Good
+        <input type="radio" name="rating" value="Average"> Average
+        <input type="radio" name="rating" value="Poor"> Poor<br><br>
+
+        <label>Comments:</label><br>
+        <textarea name="comments" rows="4" cols="40" placeholder="Write your feedback here textarea"></textarea><br><br>
+
+        <input type="submit" value="Submit Feedback">
+    </form>
+
+    <hr>
+
+    <!-- Contact Us Section -->
+    <h2 id="contact">Contact Us</h2>
+    <p>If you have any questions, feel free to reach out!</p>
+    <p>Email: support@recipesportal.com</p>
+    <p>Phone: +91 86625 11531</p>
+
+    <hr>
+
+    <!-- About Section -->
+    <h2>About This Project</h2>
+    <p>This project is created using only HTML by Dhiya.</p>
+    <p>It demonstrates how to design simple web pages for user input, navigation, and displaying information.</p>
+
+    <hr>
+
+    <!-- Footer -->
+    <p><b>© 2025 Online Recipe Sharing Portal | Created by Dhiya</b></p>
+
+</body>
+</html
